@@ -1,0 +1,5 @@
+import ListePrenoms from './ListePrenoms' function App() {
+    return ( <div> <h1>Mon application</h1> <ListePrenoms /> </div>)
+}
+
+export default App
